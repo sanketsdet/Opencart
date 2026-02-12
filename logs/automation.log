@@ -1,0 +1,8 @@
+2026-02-12 00:45:06 INFO  TC001_AccountRegistrationTest:16 - Starting TC001_
+2026-02-12 00:45:06 INFO  TC001_AccountRegistrationTest:22 - Clicked on My Account link
+2026-02-12 00:45:07 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register link
+2026-02-12 00:45:07 INFO  TC001_AccountRegistrationTest:28 - Providing Customer Details
+2026-02-12 00:45:08 INFO  TC001_AccountRegistrationTest:35 - Validating Expected Message
+2026-02-12 00:45:10 INFO  TC001_AccountRegistrationTest:54 - Finished TC001_
+2026-02-12 00:45:16 INFO  TC002_LoginTest:17 - Starting TC002_LoginTest
+2026-02-12 00:45:18 INFO  TC002_LoginTest:35 - Finished TC002_LoginTest
